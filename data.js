@@ -12,15 +12,45 @@ window.HOC_LIEU = {
           "id": "bai-1-kinh-te-thi-truong",
           "title": "Bài 1. Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa",
           "description": "",
-          "duration": "",
+          "duration": "8 tiết",
           "source": "",
-          "objectives": [],
-          "opening": "",
-          "sections": [],
+          "objectives": [
+            "a. Về kiến thức: nắm vững kiến thức cơ bản về lý luận kinh tế thị trường và thể chế kinh tế thị trường; hiểu rõ quan điểm, đặc trưng của nền kinh tế thị trường định hướng xã hội chủ nghĩa; những vấn đề thực tiễn và các giải pháp chủ yếu nhằm phát triển kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam.",
+            "b. Về kỹ năng: có kỹ năng phân tích, tham mưu xây dựng và thực thi chính sách, vận dụng sáng tạo lý luận về kinh tế thị trường định hướng xã hội chủ nghĩa vào thực tiễn công tác ở đơn vị, ngành hay địa phương.",
+            "c. Về tư tưởng: củng cố niềm tin vào chủ trương, đường lối của Đảng, chính sách của Nhà nước về nền tảng khoa học của nền kinh tế thị trường định hướng xã hội chủ nghĩa; hình thành tư duy, tầm nhìn chiến lược và ý thức trách nhiệm trong sự nghiệp xây dựng và phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa tại Việt Nam."
+          ],
+          "opening": "Điều kiện để ra đời nền sản xuất hàng hóa?",
+          "sections": [
+            {
+              "title": "Lý luận chung về KTTT và thể chế KTTT",
+              "body": "- Quan niệm KTTT, thể chế KTTT\n"
+            },
+            {
+              "title": "Quan niệm và đặc trưng kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam",
+              "body": "- Sự cần thiết khách quan và quan điểm phát triển kinh tế thị trường định hướng xã hội chủ nghĩa xã hội ở Việt Nam \n- Mô hình, mục tiêu, nhiệm vụ và đặc trưng phát triển kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam"
+            },
+            {
+              "title": "Thực tiễn và giải pháp phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam ",
+              "body": "- Thực tiễn phát triển kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam\n- Một số giải pháp cơ bản phát triển kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam."
+            }
+          ],
           "cases": [],
           "questions": [],
           "reflection": "",
-          "resources": [],
+          "resources": [
+            {
+              "name": "Học viện Chính trị quốc gia Hồ Chí Minh (2026), Đường lối của Đảng, chính sách, pháp luật của Nhà nước Việt Nam về một số lĩnh vực (Giáo trình Trung cấp lý luận chính trị), Nxb Lý luận chính trị, HN.",
+              "url": ""
+            },
+            {
+              "name": "Đảng Cộng sản Việt Nam, Văn kiện Đại hội đại biểu toàn quốc lần thứ XII, XIII, XIV, Nxb Chính trị quốc gia Sự thật, H.2016, H.2021, H.2026.",
+              "url": ""
+            },
+            {
+              "name": "Ban Chấp hành Trung ương: Nghị quyết số 11-NQ/TW, ngày 03/6/2017 Hội nghị lần thứ năm khóa XII về hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa.",
+              "url": ""
+            }
+          ],
           "submitUrl": "",
           "media": []
         },
@@ -152,7 +182,8 @@ window.HOC_LIEU = {
                 "Cần hỏi thêm những thông tin nào trước khi đánh giá kết quả hoạt động?",
                 "Vấn đề trọng tâm về tập hợp, chăm lo thanh niên là gì?",
                 "Đoàn xã cần thay đổi cách tổ chức và đánh giá hiệu quả như thế nào?"
-              ]
+              ],
+              "media": []
             }
           ],
           "questions": [
