@@ -4,13 +4,100 @@ window.HOC_LIEU = {
   "school": "Trường Chính trị Trường Chinh tỉnh Ninh Bình",
   "courses": [
     {
-      "id": "mat-tran",
-      "title": "Mặt trận Tổ quốc và các tổ chức chính trị – xã hội",
-      "description": "Tìm hiểu vị trí, vai trò, chức năng, nhiệm vụ và phương thức hoạt động của các tổ chức trong hệ thống chính trị.",
+      "id": "duong-loi-chinh-sach",
+      "title": "Đường lối của Đảng, chính sách, pháp luật của Nhà nước Việt Nam về một số lĩnh vực",
+      "description": "",
       "lessons": [
         {
+          "id": "bai-1-kinh-te-thi-truong",
+          "title": "Bài 1. Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa",
+          "description": "",
+          "duration": "",
+          "source": "",
+          "objectives": [],
+          "opening": "",
+          "sections": [],
+          "cases": [],
+          "questions": [],
+          "reflection": "",
+          "resources": [],
+          "submitUrl": "",
+          "media": []
+        },
+        {
+          "id": "bai-2-cnh-hdh",
+          "title": "Bài 2. Đẩy mạnh CNH, HĐH gắn với phát triển kinh tế tri thức và kinh tế số",
+          "description": "",
+          "duration": "",
+          "source": "",
+          "objectives": [],
+          "opening": "",
+          "sections": [],
+          "cases": [],
+          "questions": [],
+          "reflection": "",
+          "resources": [],
+          "submitUrl": "",
+          "media": []
+        },
+        {
+          "id": "bai-3-van-hoa-con-nguoi",
+          "title": "Bài 3. Xây dựng, phát triển văn hóa, con người Việt Nam",
+          "description": "",
+          "duration": "",
+          "source": "",
+          "objectives": [],
+          "opening": "",
+          "sections": [],
+          "cases": [],
+          "questions": [],
+          "reflection": "",
+          "resources": [],
+          "submitUrl": "",
+          "media": []
+        },
+        {
+          "id": "bai-8-an-ninh-quoc-gia",
+          "title": "Bài 8. Chiến lược an ninh quốc gia",
+          "description": "",
+          "duration": "",
+          "source": "",
+          "objectives": [],
+          "opening": "",
+          "sections": [],
+          "cases": [],
+          "questions": [],
+          "reflection": "",
+          "resources": [],
+          "submitUrl": "",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "mat-tran",
+      "title": "Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội",
+      "description": "",
+      "lessons": [
+        {
+          "id": "bai-2-cong-doan",
+          "title": "Bài 2. Công đoàn Việt Nam trong sự nghiệp CNH, HĐH đất nước và hội nhập quốc tế",
+          "description": "",
+          "duration": "",
+          "source": "",
+          "objectives": [],
+          "opening": "",
+          "sections": [],
+          "cases": [],
+          "questions": [],
+          "reflection": "",
+          "resources": [],
+          "submitUrl": "",
+          "media": []
+        },
+        {
           "id": "bai-4-doan",
-          "title": "Bài 4. Đoàn Thanh niên Cộng sản Hồ Chí Minh trong công cuộc đổi mới đất nước hiện nay",
+          "title": "Bài 4. Đoàn TNCS Hồ Chí Minh trong công cuộc đổi mới đất nước hiện nay",
           "description": "Nhận thức về tổ chức Đoàn, công tác thanh niên và vận dụng vào thực tiễn ở cơ sở.",
           "duration": "08 tiết",
           "source": "Giáo án Bài 4 – Đoàn TNCS Hồ Chí Minh, ngày 23/12/2026; Tình huống bài 4 ĐTN mới nhất, 22/12/2026. Nội dung tóm lược và câu hỏi luyện tập; cần giảng viên duyệt trước công bố chính thức.",
@@ -46,6 +133,16 @@ window.HOC_LIEU = {
                 "Vận dụng chức năng, nhiệm vụ của Đoàn, đồng chí hãy làm rõ mối quan hệ giữa thực hiện nhiệm vụ chính trị và chăm lo thanh thiếu nhi.",
                 "Nếu là Bí thư Đoàn xã A, đồng chí sẽ huy động, phân công lực lượng thế nào để thực hiện hiệu quả cả hai nhiệm vụ?",
                 "Cấp ủy, chính quyền, Mặt trận Tổ quốc và các đoàn thể cần phối hợp như thế nào?"
+              ],
+              "media": [
+                {
+                  "type": "image",
+                  "title": "Đoàn viên hỗ trợ người dân thực hiện dịch vụ hành chính công",
+                  "url": "doan-vien-ho-tro-dich-vu-cong.png",
+                  "caption": "Quan sát hình ảnh và phân tích vai trò xung kích của đoàn viên trong hỗ trợ người dân tiếp cận dịch vụ công, gắn với tình huống thảo luận của bài học.",
+                  "source": "Báo Tiền Phong · 2025",
+                  "sourceUrl": "https://tienphong.vn/ao-xanh-khi-the-ra-quan-ho-tro-nguoi-dan-thuc-hien-dich-vu-hanh-chinh-cong-post1756696.tpo"
+                }
               ]
             },
             {
@@ -215,21 +312,50 @@ window.HOC_LIEU = {
               "url": "https://doanthanhnien.vn/"
             }
           ],
-          "submitUrl": ""
+          "submitUrl": "",
+          "media": [
+            {
+              "type": "image",
+              "title": "Đoàn viên hỗ trợ người dân thực hiện dịch vụ hành chính công",
+              "url": "doan-vien-ho-tro-dich-vu-cong.png",
+              "caption": "Quan sát hình ảnh và phân tích vai trò xung kích của đoàn viên trong hỗ trợ người dân tiếp cận dịch vụ công, gắn với tình huống thảo luận của bài học.",
+              "source": "Báo Tiền Phong · 2025",
+              "sourceUrl": "https://tienphong.vn/ao-xanh-khi-the-ra-quan-ho-tro-nguoi-dan-thuc-hien-dich-vu-hanh-chinh-cong-post1756696.tpo"
+            },
+            {
+              "type": "video",
+              "title": "Bình dân học vụ số – Lan tỏa tri thức, kiến tạo công dân số Ninh Bình",
+              "url": "https://nbtv.vn/video/binh-dan-hoc-vu-so-lan-toa-tri-thuc-kien-tao-cong-dan-so-ninh-binh",
+              "caption": "Xem phóng sự và liên hệ với vai trò của tổ chức Đoàn trong triển khai nhiệm vụ chuyển đổi số tại cơ sở.",
+              "source": "Báo và Phát thanh, Truyền hình Ninh Bình · 16/11/2025",
+              "sourceUrl": "https://nbtv.vn/video/binh-dan-hoc-vu-so-lan-toa-tri-thuc-kien-tao-cong-dan-so-ninh-binh"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "xay-dung-dang",
-      "title": "Xây dựng Đảng",
-      "description": "Bổ sung lần lượt các bài giảng về tổ chức và hoạt động của Đảng, công tác xây dựng Đảng ở cơ sở.",
-      "lessons": []
-    },
-    {
       "id": "thuc-tien-ninh-binh",
-      "title": "Thực tiễn tỉnh Ninh Bình",
-      "description": "Hệ thống hóa chuyên đề, mô hình, kinh nghiệm và tình huống gắn với địa phương.",
-      "lessons": []
+      "title": "Thực tiễn và kinh nghiệm xây dựng, phát triển tỉnh Ninh Bình",
+      "description": "",
+      "lessons": [
+        {
+          "id": "bai-5-doi-moi-sang-tao",
+          "title": "Bài 5. Đổi mới, sáng tạo, chuyển đổi số và hội nhập quốc tế tại tỉnh Ninh Bình trong bối cảnh mới",
+          "description": "",
+          "duration": "",
+          "source": "",
+          "objectives": [],
+          "opening": "",
+          "sections": [],
+          "cases": [],
+          "questions": [],
+          "reflection": "",
+          "resources": [],
+          "submitUrl": "",
+          "media": []
+        }
+      ]
     }
   ]
 };
